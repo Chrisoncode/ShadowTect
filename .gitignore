@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+
+# Virtual environments
+.venv/
+.venv-*/
+venv/
+env/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.*
+
+# Databases, local logs, generated reports and scanner output
+*.db
+*.sqlite
+*.sqlite3
+*.log
+logs/
+app/logs/*.log
+reports/
+shadowtect_gui/reports/*
+
+# PyInstaller and generated distribution files
+build/
+dist/
+*.spec
+!ShadowTect.spec
+*.manifest
+*.toc
+*.pyz
+*.pkg
+_MEI*/
+
+# IDE/editor files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
